@@ -30,16 +30,14 @@ Tools:
 - Visual Studio Code
 - Git & GitHub
 
-📂 Project Structure
+📁 Project Structure
 
 AI-Career-Roadmap/
 │
 ├── Backend/
-│   │
 │   ├── static/
 │   │   ├── css/
 │   │   │   └── style.css
-│   │   │
 │   │   └── js/
 │   │       └── script.js
 │   │
