@@ -35,11 +35,10 @@ Tools:
 AI-Career-Roadmap/
 │
 ├── Backend/
+│   │
 │   ├── static/
-│   │   ├── css/
-│   │   │   └── style.css
-│   │   └── js/
-│   │       └── script.js
+│   │   ├── script.js
+│   │   └── style.css
 │   │
 │   ├── templates/
 │   │   └── index.html
