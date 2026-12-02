@@ -32,7 +32,8 @@ Tools:
 
 📁 Project Structure
 
-```AI-Career-Roadmap/
+```
+AI-Career-Roadmap/
 │
 ├── Backend/
 │   │
