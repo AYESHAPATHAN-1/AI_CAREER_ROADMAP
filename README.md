@@ -35,15 +35,23 @@ Tools:
 AI-Career-Roadmap/
 │
 ├── Backend/
+│   │
 │   ├── static/
 │   │   ├── css/
+│   │   │   └── style.css
+│   │   │
 │   │   └── js/
+│   │       └── script.js
+│   │
 │   ├── templates/
 │   │   └── index.html
+│   │
 │   ├── app.py
 │   └── requirements.txt
 │
-└── final report/
+├── final report/
+│
+└── README.md
 
 ⚙️ Installation and Setup
 
