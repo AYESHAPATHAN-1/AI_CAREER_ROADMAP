@@ -32,7 +32,7 @@ Tools:
 
 📁 Project Structure
 
-AI-Career-Roadmap/
+```AI-Career-Roadmap/
 │
 ├── Backend/
 │   │
@@ -48,7 +48,8 @@ AI-Career-Roadmap/
 │
 ├── final report/
 │
-└── README.md
+└── README.md```
+
 
 ⚙️ Installation and Setup
 
